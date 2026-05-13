@@ -1,0 +1,25 @@
+app = "rawon-s0bzpa"
+primary_region = "ams"
+
+[http_service]
+auto_start_machines = true
+auto_stop_machines = false
+force_https = true
+internal_port = 8_080
+min_machines_running = 1
+processes = [ "app" ]
+
+[[mounts]]
+auto_extend_size_increment = "1GB"
+auto_extend_size_limit = "10GB"
+auto_extend_size_threshold = 80
+destination = "/data"
+source = "data"
+
+[processes]
+app = "node ./dbsetup.js /app/entrypoint.sh"
+
+[[vm]]
+cpu_kind = "performance"
+cpus = 8
+memory = "30gb"
