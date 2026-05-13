@@ -16,9 +16,6 @@ auto_extend_size_threshold = 80
 destination = "/data"
 source = "data"
 
-[processes]
-app = "node ./dbsetup.js /app/entrypoint.sh"
-
 [[vm]]
 cpu_kind = "performance"
 cpus = 8
