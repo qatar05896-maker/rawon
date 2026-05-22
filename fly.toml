@@ -1,5 +1,5 @@
 app = "rawon-s0bzpa"
-primary_region = "ams"
+primary_region = "fra"
 
 [http_service]
 auto_start_machines = true
